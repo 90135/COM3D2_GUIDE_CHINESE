@@ -6,6 +6,8 @@ COM3D2.5 是 COM3D2 的半代升级版，主要是升级了 Unity 版本和兼�
 
 COM3D2 使用 Unity 5.6，版本号为 2.X， COM3D2.5 使用 Unity 2022.3.62，版本号为 3.X
 
+CRC3D3 是 KISS 的新游戏，使用 Unity 2022.3.62
+
 在游戏目录下面的 update.lst 里面可以看到游戏版本，例如 COM3D2x64.exe,24905 就是 2.49.5 版本，同理 CRC3D3 和 KCES 的版本号都在这看
 
 - KCES 是 KISS 后来推出的专用角色编辑系统，以后的角色编辑和 MOD 都在这里做，做完可以导出到 COM3D2.5 使用。（版本号到 1.34.5）
@@ -37,11 +39,13 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 必要的制作说明和背景信息请参考此仓库 https://github.com/MeidoPromotionAssociation/COM3D2_Simple_MOD_Guide_Chinese 以及 https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/wiki/Home.md 此仓库包含了制作 MOD 的必要说明和各种工具的链接
 
-编辑 COM3D2/KCES2/CRC3C3 文件时请使用 [MeidoSerialization](https://github.com/MeidoPromotionAssociation/MeidoSerialization) 其支持解包和打包所有文件
+编辑 COM3D2/KCES2/CRC3C3 文件时请使用 [MeidoSerialization](https://github.com/MeidoPromotionAssociation/MeidoSerialization) 其支持解包和打包这些游戏的所有文件
 
 需要进行 Blender 操作时请按照 mmt3d 版 [Blender-CM3D2-Converter 插件](https://github.com/mmt3d/Blender-CM3D2-Converter/blob/bl_33/docs/README.new.md) 使用 Blender 5.2+
 
 需要使用高级着色器（NPRSHAER 或 liltoon 等）时参考此教程为用户安装 ShaderServant 以及着色器 https://github.com/MeidoPromotionAssociation/COM3D2_Simple_MOD_Guide_Chinese/blob/main/%E9%99%84%E5%BD%95/ShaderServant%20%E5%92%8C%20MaterialEditor%20%E7%9A%84%E5%AE%89%E8%A3%85.md
+
+目前无法直接往 CRC3D3 中添加 MOD，只能添加到 KCES2，KCES2 MOD 的制作方法同样在 COM3D2_Simple_MOD_Guide_Chinese 中
 
 ## 制作场景 MOD
 
