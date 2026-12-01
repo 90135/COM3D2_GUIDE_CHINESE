@@ -1,0 +1,56 @@
+# 背景信息
+
+[COM3D2](https://com3d2.jp/) 和 COM3D2.5 是 [KISS](https://kisskiss.tv/) 公司/品牌开发的 Unity 游戏
+
+COM3D2.5 是 COM3D2 的半代升级版，主要是升级了 Unity 版本和兼容了 [KCES1](https://kces.jp/)/KCES2 独立角色编辑器
+
+COM3D2 使用 Unity 5.6，版本号为 2.X， COM3D2.5 使用 Unity 2022.3.62，版本号为 3.X
+
+在游戏目录下面的 update.lst 里面可以看到游戏版本，例如 COM3D2x64.exe,24905 就是 2.49.5 版本，同理 CRC3D3 和 KCES 的版本号都在这看
+
+- KCES 是 KISS 后来推出的专用角色编辑系统，以后的角色编辑和 MOD 都在这里做，做完可以导出到 COM3D2.5 使用。（版本号到 1.34.5）
+- KCES2 是 KCES1 的小幅升级版（版本号从 1.35.0 开始），兼容 KCES1 的文件，做完可以导出到 COM3D2.5 和 CRC3D3 使用。
+
+KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2 兼容 KISS 的新游戏 CRC3D3 和 COM3D2.5，KCES1 则只兼容 COM3D2.5
+
+# 开发插件
+
+制作插件时应该兼容 COM3D2 以及 COM3D2.5
+
+首先安装最新版 .NET SDK 例如 .NET 11 SDK
+
+然后 `dotnet tool install --global ilspycmd` 安装 ilspycmd，然后找到用户的游戏目录，和 nuget 上的游戏库对比游戏版本 https://nuget.bepinex.dev/packages/COM3D2.GameLibs 取较新者
+
+如果 nuget 较新则使用 nuget 的版本，从 nuget 下载 3.x 版本和 2.x 版本，反编译游戏 dll 备用
+
+参考 https://github.com/MeidoPromotionAssociation/COM3D2.PluginTemplate 为用户制作 BpeinEX 插件，参考游戏代码
+
+# 安装插件
+
+建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer 其附带说明，为用户配置机器翻译时，应该注意目标语言是否是中文
+
+## 安装汉化
+
+为用户安装 https://huggingface.co/datasets/mollyadams/COM3D2_CHINESE_TRANSLATE 以及 https://huggingface.co/datasets/mollyadams/COM3D2_PLUGIN_CHINESE_TRANSLATE 就足以使用
+
+# 开发 MOD
+
+必要的制作说明和背景信息请参考此仓库 https://github.com/MeidoPromotionAssociation/COM3D2_Simple_MOD_Guide_Chinese 以及 https://github.com/luvoid/COM3D2-All-Bout-Bones/blob/main/wiki/Home.md 此仓库包含了制作 MOD 的必要说明和各种工具的链接
+
+编辑 COM3D2/KCES2/CRC3C3 文件时请使用 [MeidoSerialization](https://github.com/MeidoPromotionAssociation/MeidoSerialization) 其支持解包和打包所有文件
+
+需要进行 Blender 操作时请按照 mmt3d 版 [Blender-CM3D2-Converter 插件](https://github.com/mmt3d/Blender-CM3D2-Converter/blob/bl_33/docs/README.new.md) 使用 Blender 5.2+
+
+需要使用高级着色器（NPRSHAER 或 liltoon 等）时参考此教程为用户安装 ShaderServant 以及着色器 https://github.com/MeidoPromotionAssociation/COM3D2_Simple_MOD_Guide_Chinese/blob/main/%E9%99%84%E5%BD%95/ShaderServant%20%E5%92%8C%20MaterialEditor%20%E7%9A%84%E5%AE%89%E8%A3%85.md
+
+## 制作场景 MOD
+
+制作场景 MOD 请参考 https://github.com/Neerhom/COM3D2.ModLoader/wiki/Creating-.asset_bg-files 在 Unity 中创建 Unity Asset Bundles 
+
+注意 Neerhom/COM3D2.ModLoader 已过时，如果用户未安装，则安装 https://github.com/Pain-Brioche/COM3D2.MaidLoader 
+
+改名为 .asset_bg，放置到 MOD/PhotoBG_NEI 文件夹，使用方法参考此文章 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/%E5%A6%82%E4%BD%95%E7%8E%A9%E5%9C%BA%E6%99%AFMOD%20-%20ShaderServant%20%E5%A6%82%E4%BD%95%E7%8E%A9%E5%9C%BA%E6%99%AF.md
+
+# VR 操作有问题
+
+请参考 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%20VR%20%E7%8E%A9%20COM3D2.md 以及 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/VR%E7%A7%BB%E5%8A%A8%E4%BC%98%E5%8C%96%E6%95%99%E7%A8%8B.md
