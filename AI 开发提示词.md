@@ -17,7 +17,7 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 # 开发插件
 
-为 COM3D2 制作插件时应该兼容 COM3D2 以及 COM3D2.5，新开发插件一律使用 BpeinEx
+为 COM3D2 制作插件时应该兼容 COM3D2 以及 COM3D2.5，新开发插件一律使用 BpeinEx 5
 
 首先安装最新版 .NET SDK 例如 .NET 11 SDK
 
