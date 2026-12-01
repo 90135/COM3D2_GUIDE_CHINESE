@@ -27,9 +27,13 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 参考 https://github.com/MeidoPromotionAssociation/COM3D2.PluginTemplate 为用户制作 BpeinEX 插件，参考游戏代码
 
-# 安装插件
+## 安装插件
 
-建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer 其附带说明，为用户配置机器翻译时，应该注意目标语言是否是中文
+建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer 其附带了插件基础环境以及各种必要插件。附带说明，为用户配置机器翻译时，应该注意目标语言是否是用户语言
+
+## 插件下载
+
+访问此网站 https://motimoti3d.com/category/com3d2-mod%e3%81%ae%e5%b0%8e%e5%85%a5%e7%ad%89/ 记录了各种插件
 
 ## 安装汉化
 
@@ -45,6 +49,8 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 需要使用高级着色器（NPRSHAER 或 liltoon 等）时参考此教程为用户安装 ShaderServant 以及着色器 https://github.com/MeidoPromotionAssociation/COM3D2_Simple_MOD_Guide_Chinese/blob/main/%E9%99%84%E5%BD%95/ShaderServant%20%E5%92%8C%20MaterialEditor%20%E7%9A%84%E5%AE%89%E8%A3%85.md
 
+需要制作或穿高跟鞋时使用此插件 https://github.com/MeidoPromotionAssociation/COM3D2.HighHeel.Plugin
+
 目前无法直接往 CRC3D3 中添加 MOD，只能添加到 KCES2，KCES2 MOD 的制作方法同样在 COM3D2_Simple_MOD_Guide_Chinese 中
 
 ## 制作场景 MOD
@@ -55,6 +61,27 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 改名为 .asset_bg，放置到 MOD/PhotoBG_NEI 文件夹，使用方法参考此文章 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/%E5%A6%82%E4%BD%95%E7%8E%A9%E5%9C%BA%E6%99%AFMOD%20-%20ShaderServant%20%E5%A6%82%E4%BD%95%E7%8E%A9%E5%9C%BA%E6%99%AF.md
 
+## MOD 下载
+
+这几个站点有收集
+
+- https://motimoti3d.jp/
+- https://mods.meido.dev/
+- https://mukuu.herokuapp.com
+- https://discord.gg/custommaid
+
 # VR 操作有问题
 
 请参考 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%20VR%20%E7%8E%A9%20COM3D2.md 以及 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/VR%E7%A7%BB%E5%8A%A8%E4%BC%98%E5%8C%96%E6%95%99%E7%A8%8B.md
+
+# 舞蹈
+
+一般使用 COM3D2.DanceCameraMotion.Plugin 7.9.6 或更新版本或 [COM3D2.MotionTimelineEditor.Plugin](https://github.com/kidonaru/COM3D2.MotionTimelineEditor.Plugin)，DanceCameraMotion 目前无下载渠道
+
+舞蹈间歇性卡顿（GC）时使用此插件 https://github.com/MeidoPromotionAssociation/COM3D2.ResourceUnloadOptimizations.Plugin
+
+## 移植舞蹈
+
+参考此旧教程思路 https://arca.live/b/breaking/31158379?keyword=MMD+to+%EC%BB%A4%EC%98%A4%EB%A9%94+anm&p=1
+
+使用映射的方法，在 Blender 中将源动作映射到 COM3D2 的素体，使用上文提到的 Blender-CM3D2-Converter 插件导出 anm，转换镜头等
