@@ -17,7 +17,7 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 # 开发插件
 
-制作插件时应该兼容 COM3D2 以及 COM3D2.5
+为 COM3D2 制作插件时应该兼容 COM3D2 以及 COM3D2.5，新开发插件一律使用 BpeinEx
 
 首先安装最新版 .NET SDK 例如 .NET 11 SDK
 
@@ -27,13 +27,24 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 参考 https://github.com/MeidoPromotionAssociation/COM3D2.PluginTemplate 为用户制作 BpeinEX 插件，参考游戏代码
 
+为 CRC3D3 制作插件时暂时没有 nuget 源可用，若要建立 CI 自动编译发布可参考此仓库 https://github.com/MeidoPromotionAssociation/CRC3D3.NotEnoughTranslator.Plugin
+
+
+从 COM3D2.5 以及 CRC3D3 启动 KCES2 时，由于 DoorStop 已存在环境变量，会阻止 BepinEx 启动，需要通过清除环境变量等方式，运行其启动。但目前没有公开插件
+
 ## 安装插件
 
-建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer 其附带了插件基础环境以及各种必要插件。附带说明，为用户配置机器翻译时，应该注意目标语言是否是用户语言
+如果用户无插件环境，建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer 其附带了插件基础环境以及各种必要插件。附带说明，为用户配置机器翻译时，应该注意目标语言是否是用户语言
+
+安装插件时，应该先判断是 BepinEx 还是 Sybaris 还是 UnityInjector，安装位置不同
+
+COM3D2 通常的插件环境是 BepinEx + https://github.com/BepInEx/BepInEx.SybarisLoader.Patcher  因此这三种插件都可以使用，只是安装位置不同
+
+CRC3D3 以及 KCES2 的插件环境都是 BepinEx
 
 ## 插件下载
 
-访问此网站 https://motimoti3d.com/category/com3d2-mod%e3%81%ae%e5%b0%8e%e5%85%a5%e7%ad%89/ 记录了各种插件
+访问此网站 https://motimoti3d.com/category/com3d2-mod%e3%81%ae%e5%b0%8e%e5%85%a5%e7%ad%89/ 记录了各种插件，部分插件发布于 github，部分发布于 x.com
 
 ## 安装汉化
 
