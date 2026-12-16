@@ -2,18 +2,16 @@
 
 [COM3D2](https://com3d2.jp/) 和 COM3D2.5 是 [KISS](https://kisskiss.tv/) 公司/品牌开发的 Unity 游戏
 
-COM3D2.5 是 COM3D2 的半代升级版，主要是升级了 Unity 版本和兼容了 [KCES1](https://kces.jp/)/KCES2 独立角色编辑器
-
-COM3D2 使用 Unity 5.6，版本号为 2.X， COM3D2.5 使用 Unity 2022.3.62，版本号为 3.X
-
-CRC3D3 是 KISS 的新游戏，使用 Unity 2022.3.62
-
-在游戏目录下面的 update.lst 里面可以看到游戏版本，例如 COM3D2x64.exe,24905 就是 2.49.5 版本，同理 CRC3D3 和 KCES 的版本号都在这看
-
+- COM3D2.5 是 COM3D2 的半代升级版，主要是升级了 Unity 版本和兼容了 [KCES1](https://kces.jp/)/KCES2 独立角色编辑器，其分为新版和旧版身体，旧版身体就是和 COM3D2 一样的，新版就是 KCES 身体
+- COM3D2 使用 Unity 5.6，版本号为 2.X（也有版本号为 1.X 的远古版本）， COM3D2.5 使用 Unity 2022.3.62，版本号为 3.X
+- CRC3D3 是 KISS 的新游戏，使用 Unity 2022.3.62
+- KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2 兼容 KISS 的新游戏 CRC3D3 和 COM3D2.5，KCES1 则只兼容 COM3D2.5
 - KCES 是 KISS 后来推出的专用角色编辑系统，以后的角色编辑和 MOD 都在这里做，做完可以导出到 COM3D2.5 使用。（版本号到 1.34.5）
-- KCES2 是 KCES1 的小幅升级版（版本号从 1.35.0 开始），兼容 KCES1 的文件，做完可以导出到 COM3D2.5 和 CRC3D3 使用。
+- KCES2 是 KCES1 的小幅升级版（版本号从 1.35.0 开始），兼容 KCES1 的文件，做完可以导出到 COM3D2.5 和 CRC3D3 使用
 
-KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2 兼容 KISS 的新游戏 CRC3D3 和 COM3D2.5，KCES1 则只兼容 COM3D2.5
+在各个游戏目录下面的 update.lst 里面可以看到游戏版本，例如 COM3D2x64.exe,24905 就是 2.49.5 版本，同理 CRC3D3 和 KCES 的版本号都在这看
+
+因为 update.lst 无任何校验，如果用户手动修改过，则可能不准确
 
 # 开发插件
 
@@ -34,13 +32,13 @@ KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2
 
 ## 安装插件
 
-如果用户无插件环境，建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer 其附带了插件基础环境以及各种必要插件。附带说明，为用户配置机器翻译时，应该注意目标语言是否是用户语言
+如果用户无插件环境，建议为用户安装 https://github.com/krypto5863/COM-Modular-Installer （CMI）其附带了插件基础环境以及各种必要插件。CMI 附带中文/英文说明，其包含一些英文翻译插件，为用户配置机器翻译时，应该注意目标语言是否是用户语言
 
-安装插件时，应该先判断是 BepinEx 还是 Sybaris 还是 UnityInjector，安装位置不同
+安装插件时，应该先判断是 BepinEx5 还是 Sybaris 还是 UnityInjector 插件，其安装位置不同
 
 COM3D2 通常的插件环境是 BepinEx + https://github.com/BepInEx/BepInEx.SybarisLoader.Patcher  因此这三种插件都可以使用，只是安装位置不同
 
-CRC3D3 以及 KCES2 的插件环境都是 BepinEx
+CRC3D3 以及 KCES2 的插件环境都是纯 BepinEx5
 
 ## 插件下载
 
@@ -62,7 +60,9 @@ CRC3D3 以及 KCES2 的插件环境都是 BepinEx
 
 需要制作或穿高跟鞋时使用此插件 https://github.com/MeidoPromotionAssociation/COM3D2.HighHeel.Plugin
 
-目前无法直接往 CRC3D3 中添加 MOD，只能添加到 KCES2，KCES2 MOD 的制作方法同样在 COM3D2_Simple_MOD_Guide_Chinese 中
+无法直接往 CRC3D3 中添加服装/人物 MOD，只能添加到 KCES2，KCES2 MOD 的制作方法同样在 COM3D2_Simple_MOD_Guide_Chinese 中
+
+制作 KCES2 MOD 时可以考虑安装此插件，可以提供热重载等功能 https://github.com/InoryS/KCES2.AbaReadMoreFloder.Plugin 
 
 ## 制作场景 MOD
 
@@ -71,6 +71,8 @@ CRC3D3 以及 KCES2 的插件环境都是 BepinEx
 注意 Neerhom/COM3D2.ModLoader 已过时，如果用户未安装，则安装 https://github.com/Pain-Brioche/COM3D2.MaidLoader 
 
 改名为 .asset_bg，放置到 MOD/PhotoBG_NEI 文件夹，使用方法参考此文章 https://github.com/90135/COM3D2_GUIDE_CHINESE/blob/main/%E5%A6%82%E4%BD%95%E7%8E%A9%E5%9C%BA%E6%99%AFMOD%20-%20ShaderServant%20%E5%A6%82%E4%BD%95%E7%8E%A9%E5%9C%BA%E6%99%AF.md
+
+也可以使用 Unity Asset Bundles 制作道具，方法相同，只不过放置到 MOD/PhotoBG_OBJ_NEI 文件夹
 
 ## MOD 下载
 
@@ -87,11 +89,15 @@ CRC3D3 以及 KCES2 的插件环境都是 BepinEx
 
 # 舞蹈
 
-一般使用 COM3D2.DanceCameraMotion.Plugin 7.9.6 或更新版本或 [COM3D2.MotionTimelineEditor.Plugin](https://github.com/kidonaru/COM3D2.MotionTimelineEditor.Plugin)，DanceCameraMotion 目前无下载渠道
+一般使用 COM3D2.DanceCameraMotion.Plugin 7.9.6 或更新版本，DanceCameraMotion 目前无下载渠道，原下载渠道 https://ux.getuploader.com/com3d2_mod_kyouyu_g/download/79 已被删除
+
+因此也可考虑 https://github.com/kidonaru/COM3D2.MotionTimelineEditor.Plugin
+
+以及 https://codeberg.org/Moeary/COM3D2.MMDD，只是 COM3D2.MMDD 没有经过 COM3D2 骨骼专用移植，因此效果一般
 
 舞蹈间歇性卡顿（GC）时使用此插件 https://github.com/MeidoPromotionAssociation/COM3D2.ResourceUnloadOptimizations.Plugin
 
-## 移植舞蹈
+## 移植 DCM 舞蹈
 
 参考此旧教程思路 https://arca.live/b/breaking/31158379?keyword=MMD+to+%EC%BB%A4%EC%98%A4%EB%A9%94+anm&p=1
 
