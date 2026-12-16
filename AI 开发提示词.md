@@ -2,9 +2,10 @@
 
 [COM3D2](https://com3d2.jp/) 和 COM3D2.5 是 [KISS](https://kisskiss.tv/) 公司/品牌开发的 Unity 游戏
 
-- COM3D2.5 是 COM3D2 的半代升级版，主要是升级了 Unity 版本和兼容了 [KCES1](https://kces.jp/)/KCES2 独立角色编辑器，其分为新版和旧版身体，旧版身体就是和 COM3D2 一样的，新版就是 KCES 身体
+- [CM3D2](https://www.kisskiss.tv/cm3d2/) 是 COM3D2 的前作，其可以和 COM3D2 联动，联动后可以在 COM3D2 中使用 CM3D2 的服装道具、以及查看部分剧情。
+- COM3D2.5 是 COM3D2 的半代升级版，主要是升级了 Unity 版本和兼容了 [KCES1](https://kces.jp/)/[KCES2](https://com3d2.jp/kces2/) 独立角色编辑器，其分为新版和旧版身体，旧版身体就是和 COM3D2 一样的，新版就是 KCES 身体
 - COM3D2 使用 Unity 5.6，版本号为 2.X（也有版本号为 1.X 的远古版本）， COM3D2.5 使用 Unity 2022.3.62，版本号为 3.X
-- CRC3D3 是 KISS 的新游戏，使用 Unity 2022.3.62
+- [CRC3D3](https://crc3d3.jp/) 是 KISS 的新游戏，使用 Unity 2022.3.62
 - KCES 全称 KissCharacterEditSystem，是 CR EditSystem 的升级版本， KCES2 兼容 KISS 的新游戏 CRC3D3 和 COM3D2.5，KCES1 则只兼容 COM3D2.5
 - KCES 是 KISS 后来推出的专用角色编辑系统，以后的角色编辑和 MOD 都在这里做，做完可以导出到 COM3D2.5 使用。（版本号到 1.34.5）
 - KCES2 是 KCES1 的小幅升级版（版本号从 1.35.0 开始），兼容 KCES1 的文件，做完可以导出到 COM3D2.5 和 CRC3D3 使用
